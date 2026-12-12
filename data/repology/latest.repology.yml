@@ -1,15 +1,3 @@
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: gri
-  visiblename: gri
-  version: 2.12.23
-  origversion: 2.12.23-bp155.3.12
-  status: outdated
-  summary: A language for scientific illustration
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Productivity/Scientific/Other
 - repo: alt_p11
   srcname: gri
   binnames:
@@ -235,6 +223,18 @@
     - GPL-3
   categories:
     - science
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: gri
+  visiblename: gri
+  version: 2.12.23
+  origversion: 2.12.23-bp155.3.12
+  status: outdated
+  summary: A language for scientific illustration
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Productivity/Scientific/Other
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: gri
@@ -271,7 +271,7 @@
     - gri-debugsource
   visiblename: gri
   version: 2.12.27
-  origversion: 2.12.27+git20240405.4d93a4e-54.14
+  origversion: 2.12.27+git20240405.4d93a4e-54.16
   status: newest
   summary: A language for scientific illustration
   licenses:
