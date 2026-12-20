@@ -1,3 +1,22 @@
+- repo: gobolinux
+  srcname: Gri
+  visiblename: Gri
+  version: 2.12.7
+  origversion: null
+  status: outdated
+- repo: aur
+  srcname: gri
+  binname: gri
+  visiblename: gri
+  version: 2.12.27
+  origversion: 1:2.12.27-2
+  status: newest
+  summary: A script-based language for scientific graphics programming
+  maintainers:
+    - kbipinkumar@aur
+    - bioarchlinuxbot@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: alt_p11
   srcname: gri
   binnames:
@@ -32,19 +51,6 @@
     - GPLv3+
   categories:
     - Development/Tools
-- repo: aur
-  srcname: gri
-  binname: gri
-  visiblename: gri
-  version: 2.12.27
-  origversion: 1:2.12.27-2
-  status: newest
-  summary: A script-based language for scientific graphics programming
-  maintainers:
-    - kbipinkumar@aur
-    - bioarchlinuxbot@aur
-  licenses:
-    - GPL-3.0-or-later
 - repo: aur
   srcname: gri-git
   binname: gri-git
@@ -179,12 +185,6 @@
     - psg@debian.org
   categories:
     - misc
-- repo: gobolinux
-  srcname: Gri
-  visiblename: Gri
-  version: 2.12.7
-  origversion: null
-  status: outdated
 - repo: haikuports_master
   srcname: sci-visualization/gri
   visiblename: sci-visualization/gri
@@ -256,7 +256,7 @@
     - gri-debugsource
   visiblename: gri
   version: 2.12.27
-  origversion: 2.12.27+git20240405.4d93a4e-2.1
+  origversion: 2.12.27+git20240405.4d93a4e-2.2
   status: newest
   summary: A language for scientific illustration
   licenses:
@@ -295,7 +295,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: gri
   binnames:
     - gri
@@ -311,7 +311,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: gri
   binnames:
     - gri
