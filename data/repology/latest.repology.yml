@@ -1,22 +1,83 @@
-- repo: gobolinux
-  srcname: Gri
-  visiblename: Gri
-  version: 2.12.7
-  origversion: null
-  status: outdated
-- repo: aur
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: gri
-  binname: gri
+  binnames:
+    - gri
+    - gri-el
+    - gri-html-doc
+    - gri-pdf-doc
   visiblename: gri
   version: 2.12.27
-  origversion: 1:2.12.27-2
+  origversion: 2.12.27-1.1
   status: newest
-  summary: A script-based language for scientific graphics programming
   maintainers:
-    - kbipinkumar@aur
-    - bioarchlinuxbot@aur
-  licenses:
-    - GPL-3.0-or-later
+    - psg@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gri
+  binnames:
+    - gri
+    - gri-el
+    - gri-html-doc
+    - gri-pdf-doc
+  visiblename: gri
+  version: 2.12.27
+  origversion: 2.12.27-1.2
+  status: newest
+  maintainers:
+    - psg@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: gri
+  binnames:
+    - gri
+    - gri-el
+    - gri-html-doc
+    - gri-pdf-doc
+  visiblename: gri
+  version: 2.12.27
+  origversion: 2.12.27-1.2
+  status: newest
+  maintainers:
+    - psg@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: gri
+  binnames:
+    - gri
+    - gri-el
+    - gri-html-doc
+    - gri-pdf-doc
+  visiblename: gri
+  version: 2.12.27
+  origversion: 2.12.27-1.1~deb11u1
+  status: newest
+  maintainers:
+    - psg@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: gri
+  binnames:
+    - gri
+    - gri-el
+    - gri-html-doc
+    - gri-pdf-doc
+  visiblename: gri
+  version: 2.12.27
+  origversion: 2.12.27-1.2
+  status: newest
+  maintainers:
+    - psg@debian.org
+  categories:
+    - misc
 - repo: alt_p11
   srcname: gri
   binnames:
@@ -51,6 +112,19 @@
     - GPLv3+
   categories:
     - Development/Tools
+- repo: aur
+  srcname: gri
+  binname: gri
+  visiblename: gri
+  version: 2.12.27
+  origversion: 1:2.12.27-2
+  status: newest
+  summary: A script-based language for scientific graphics programming
+  maintainers:
+    - kbipinkumar@aur
+    - bioarchlinuxbot@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: aur
   srcname: gri-git
   binname: gri-git
@@ -153,38 +227,12 @@
     - psg@debian.org
   categories:
     - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: gri
-  binnames:
-    - gri
-    - gri-el
-    - gri-html-doc
-    - gri-pdf-doc
-  visiblename: gri
-  version: 2.12.27
-  origversion: 2.12.27-1.1~deb11u1
-  status: newest
-  maintainers:
-    - psg@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: gri
-  binnames:
-    - gri
-    - gri-el
-    - gri-html-doc
-    - gri-pdf-doc
-  visiblename: gri
-  version: 2.12.27
-  origversion: 2.12.27-1.2
-  status: newest
-  maintainers:
-    - psg@debian.org
-  categories:
-    - misc
+- repo: gobolinux
+  srcname: Gri
+  visiblename: Gri
+  version: 2.12.7
+  origversion: null
+  status: outdated
 - repo: haikuports_master
   srcname: sci-visualization/gri
   visiblename: sci-visualization/gri
@@ -278,6 +326,21 @@
     - GPL-3.0-or-later
   categories:
     - Productivity/Scientific/Other
+- repo: opensuse_science_tumbleweed
+  srcname: gri
+  binnames:
+    - gri
+    - gri-debuginfo
+    - gri-debugsource
+  visiblename: gri
+  version: 2.12.27
+  origversion: 2.12.27+git20240405.4d93a4e-54.19
+  status: newest
+  summary: A language for scientific illustration
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Productivity/Scientific/Other
 - repo: pardus_21
   subrepo: main
   srcname: gri
@@ -358,54 +421,6 @@
     - psg@debian.org
   categories:
     - science
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: gri
-  binnames:
-    - gri
-    - gri-el
-    - gri-html-doc
-    - gri-pdf-doc
-  visiblename: gri
-  version: 2.12.27
-  origversion: 2.12.27-1.1
-  status: newest
-  maintainers:
-    - psg@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: gri
-  binnames:
-    - gri
-    - gri-el
-    - gri-html-doc
-    - gri-pdf-doc
-  visiblename: gri
-  version: 2.12.27
-  origversion: 2.12.27-1.2
-  status: newest
-  maintainers:
-    - psg@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gri
-  binnames:
-    - gri
-    - gri-el
-    - gri-html-doc
-    - gri-pdf-doc
-  visiblename: gri
-  version: 2.12.27
-  origversion: 2.12.27-1.2
-  status: newest
-  maintainers:
-    - psg@debian.org
-  categories:
-    - misc
 - repo: rpmsphere
   srcname: gri
   binnames:
@@ -591,10 +606,28 @@
     - psg@debian.org
   categories:
     - universe/misc
-- repo: wikidata
-  srcname: Q5608533
-  visiblename: Gri graphical language
-  version: 2.12.23
-  origversion: null
-  status: outdated
-  summary: extensible plotting language designed for scientists
+- repo: vaur
+  srcname: gri
+  binname: gri
+  visiblename: gri
+  version: 2.12.27
+  origversion: 1:2.12.27-2
+  status: newest
+  summary: A script-based language for scientific graphics programming
+  maintainers:
+    - kbipinkumar@aur
+    - bioarchlinuxbot@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: gri-git
+  binname: gri-git
+  visiblename: gri-git
+  version: 2.12.23.r20.gd9969d1
+  origversion: 2.12.23.r20.gd9969d1-1
+  status: rolling
+  summary: A script-based language for scientific graphics programming
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - GPL
